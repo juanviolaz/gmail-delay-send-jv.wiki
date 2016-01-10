@@ -4,6 +4,7 @@ This page is dedicated to the most common problems people are having with Gmail 
 
 - Remember that the special character that you choose must be the first character on the first line in the body of the email. Following that must be the date that you would like to send.
 
+---
 For example, this is an email message that will **NOT** work because the special character is in the email subject line instead of the body:
 
 Subject Line:
@@ -14,6 +15,7 @@ Email Body:
 
 `  I am ready whenever you are.`
 
+---
 This is another email message that will NOT work because the special character and date is not on the first line:
 
 Subject Line:
@@ -26,6 +28,8 @@ Email Body:
   I am ready whenever you are.
   @+5 minutes
 ```
+
+---
 This is the correct way to send this message:
 
 Subject Line:
@@ -41,4 +45,5 @@ Email Body:
   I am ready whenever you are.
 ```
 
-There are lot of resources to help you determine why you are having problems, please read the FAQ, configuration options and if you're still having a problem file a bug (first checking if somebody has already reported the issue).
+---
+- There are lot of resources to help you determine why you are having problems, please read the FAQ, configuration options and if you're still having a problem file a bug (first checking if somebody has already reported the issue).
